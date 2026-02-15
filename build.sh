@@ -14,8 +14,9 @@ release=(
     "-DBUILD_RELEASE"
     "-O2"
 )
-flags="${release[@]} ${default_flags[@]}"
+flags="${debug[@]} ${default_flags[@]}"
 
 mkdir -p build
 
 clang $flags sha0.c -o build/sha0
+clang $flags sha1.c -o build/sha1

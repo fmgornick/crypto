@@ -3,7 +3,7 @@
 [ ] MD5
 [ ] MD6
 [x] SHA-0
-[ ] SHA-1
+[x] SHA-1
 [ ] SHA-224
 [ ] SHA-256
 [ ] SHA-384
