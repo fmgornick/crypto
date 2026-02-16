@@ -4,8 +4,8 @@
 [ ] MD6
 [x] SHA-0
 [x] SHA-1
-[ ] SHA-224
-[ ] SHA-256
+[x] SHA-224
+[x] SHA-256
 [ ] SHA-384
 [ ] SHA-512
 [ ] SHA-512/224
